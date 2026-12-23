@@ -1,0 +1,44 @@
+{
+  "name": "document-assistant",
+  "version": "1.0.0",
+  "description": "Chat with your own lecture notes. A local-first study assistant using RAG and Ollama, no API key needed.",
+  "license": "MIT",
+  "private": true,
+  "keywords": [
+    "rag",
+    "ollama",
+    "nextjs",
+    "study",
+    "local-first",
+    "document-qa"
+  ],
+  "scripts": {
+    "dev": "next dev -H 127.0.0.1",
+    "build": "next build",
+    "start": "next start -H 127.0.0.1",
+    "lint": "eslint",
+    "typecheck": "next typegen && tsc --noEmit",
+    "serve": "next build && next start -H 127.0.0.1"
+  },
+  "dependencies": {
+    "lucide-react": "^0.577.0",
+    "mammoth": "1.13.1",
+    "next": "16.4.6",
+    "pdfjs-dist": "6.5.438",
+    "react": "19.2.3",
+    "react-dom": "19.2.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.4.6",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  }
+}
