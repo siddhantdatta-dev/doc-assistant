@@ -175,3 +175,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) if you would like to help.
 ## License
 
 [MIT](LICENSE). The sample notes were written for this project and share the same license.
+# doc-assistant
